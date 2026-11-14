@@ -1,12 +1,10 @@
 
 import React from "react";
 import { createRoot } from "react-dom/client";
-import App from "./App.jsx";
+import App from "./app.jsx";
 
-// Main portfolio stylesheet
 import "./styles/index.css";
 
-// Render the React application
 const rootElement = document.getElementById("root");
 
 if (!rootElement) {
