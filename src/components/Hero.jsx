@@ -68,7 +68,7 @@ export default function Hero({ onOpenResume }) {
 
             {/* Cinematic Staggered Split-Text Name */}
             <h1 
-              className="font-display text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-black tracking-tighter text-[#F4F1E8] leading-none mb-4 select-none flex flex-wrap"
+              className="font-display text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black tracking-tighter text-[#F4F1E8] leading-none mb-4 select-none flex flex-wrap"
               aria-label="BHOOMIKA"
             >
               {nameLetters.map((char, i) => (
