@@ -1,0 +1,317 @@
+@import "tailwindcss";
+
+/* Global foundation */
+:root {
+    color-scheme: dark;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    background: #09090f;
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    scroll-padding-top: 88px;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: #09090f;
+    color: #f8fafc;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    color: white;
+    background: #7c3aed;
+}
+
+/* Navigation */
+header {
+    min-height: 68px;
+}
+
+header nav {
+    min-height: 68px;
+    gap: 24px;
+}
+
+header nav>a:first-child {
+    flex: 0 0 auto;
+    color: white;
+}
+
+header nav>a:last-of-type {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    white-space: nowrap;
+    color: #111018;
+    background: #f8f7ff;
+}
+
+header nav>a:last-of-type:hover {
+    color: #111018;
+    background: #c4b5fd;
+}
+
+header nav a {
+    transition: color .2s ease, background .2s ease, transform .2s ease;
+}
+
+/* Section layout */
+main>section {
+    position: relative;
+}
+
+#home {
+    min-height: min(900px, 100svh);
+    padding-top: 116px;
+    padding-bottom: 88px;
+}
+
+#home>div {
+    width: min(100%, 1160px);
+    column-gap: clamp(44px, 7vw, 104px);
+}
+
+#home h1 {
+    max-width: 760px;
+    letter-spacing: -.055em;
+}
+
+#home>div>div:last-child {
+    width: 100%;
+    max-width: 430px;
+}
+
+#home>div>div:last-child>div:nth-child(2) {
+    padding: clamp(24px, 3vw, 38px);
+}
+
+#about,
+#skills,
+#projects,
+#journey,
+#contact {
+    scroll-margin-top: 88px;
+}
+
+#about,
+#skills,
+#projects,
+#journey {
+    padding-top: clamp(76px, 8vw, 112px);
+    padding-bottom: clamp(76px, 8vw, 112px);
+}
+
+#about>div,
+#skills>div,
+#projects>div,
+#journey>div,
+#contact>div {
+    width: min(100%, 1160px);
+}
+
+#about>div {
+    column-gap: clamp(40px, 7vw, 100px);
+}
+
+#skills>div>div:last-child,
+#projects>div>div:last-child {
+    margin-top: 42px;
+}
+
+#journey>div {
+    gap: clamp(42px, 6vw, 80px);
+}
+
+#contact {
+    padding-top: clamp(76px, 8vw, 112px);
+    padding-bottom: clamp(76px, 8vw, 112px);
+}
+
+/* Cards */
+#skills article,
+#projects article,
+#journey article {
+    box-shadow: 0 14px 40px rgb(0 0 0 / 12%);
+}
+
+#skills article:hover,
+#projects article:hover,
+#journey article:hover {
+    box-shadow: 0 20px 55px rgb(124 58 237 / 10%);
+}
+
+#skills article {
+    min-height: 168px;
+}
+
+#projects article {
+    min-height: 270px;
+}
+
+#projects article p {
+    max-width: 68ch;
+}
+
+/* Typography */
+section p {
+    text-wrap: pretty;
+}
+
+section h1,
+section h2,
+section h3 {
+    text-wrap: balance;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+    #home {
+        min-height: auto;
+        padding-top: 132px;
+        padding-bottom: 96px;
+    }
+
+    #home>div {
+        max-width: 760px;
+        gap: 64px;
+    }
+
+    #home>div>div:last-child {
+        max-width: 500px;
+    }
+
+    #about>div {
+        gap: 36px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    html {
+        scroll-padding-top: 76px;
+    }
+
+    header,
+    header nav {
+        min-height: 64px;
+    }
+
+    header nav {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #home {
+        padding: 112px 20px 76px;
+    }
+
+    #home h1 {
+        font-size: clamp(2.75rem, 13vw, 4.25rem);
+        line-height: 1.04;
+    }
+
+    #home>div {
+        gap: 52px;
+    }
+
+    #home>div>div:last-child>div:nth-child(2) {
+        padding: 24px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #journey,
+    #contact {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #journey {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    #skills article,
+    #projects article {
+        min-height: auto;
+    }
+
+    #contact {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* Fix Say Hello email button */
+#contact a[href^="mailto:"] {
+    background: #8b5cf6 !important;
+    color: #ffffff !important;
+    border: 1px solid #a78bfa !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transition: all 0.3s ease !important;
+}
+
+#contact a[href^="mailto:"] svg {
+    color: #ffffff !important;
+    stroke: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#contact a[href^="mailto:"]:hover {
+    background: #7c3aed !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
