@@ -89,7 +89,7 @@ export default function Hero({ onOpenResume }) {
                 {PERSONAL_INFO.title}
               </span>
               <span className="text-[#8C939C] font-mono text-xs hidden sm:inline-block">
-                // CGPA 9.0 · Government Engineering College, Hassan
+                // 4th Sem SGPA: 8.89/10 · Government Engineering College, Hassan
               </span>
             </div>
 
@@ -134,20 +134,20 @@ export default function Hero({ onOpenResume }) {
             </div>
 
             {/* Verified Key Metrics Footnote */}
-            <div className="flex items-center gap-6 pt-6 border-t border-white/[0.06] text-xs font-mono text-[#8C939C]">
+            <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-white/[0.06] text-xs font-mono text-[#8C939C]">
               <div>
-                <span className="text-[#F4F1E8] font-bold block text-sm font-display">9.0 CGPA</span>
-                <span className="text-[10px]">Academic Standing</span>
+                <span className="text-[#F4F1E8] font-bold block text-sm font-display">8.89 / 10</span>
+                <span className="text-[10px]">4th Sem SGPA</span>
               </div>
               <div className="w-[1px] h-6 bg-white/[0.08]" />
               <div>
-                <span className="text-[#D8FF43] font-bold block text-sm font-display">6th / 100</span>
-                <span className="text-[10px]">State Hackathon</span>
+                <span className="text-[#D8FF43] font-bold block text-sm font-display">2nd Prize</span>
+                <span className="text-[10px]">Code Forge · Pragathya '26</span>
               </div>
               <div className="w-[1px] h-6 bg-white/[0.08]" />
               <div>
-                <span className="text-[#4765FF] font-bold block text-sm font-display">97.44%</span>
-                <span className="text-[10px]">Taluk Topper</span>
+                <span className="text-[#4765FF] font-bold block text-sm font-display">6th / 100</span>
+                <span className="text-[10px]">AIthonathon 2.0</span>
               </div>
             </div>
 

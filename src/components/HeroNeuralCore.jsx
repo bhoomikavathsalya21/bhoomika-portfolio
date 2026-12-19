@@ -106,7 +106,7 @@ export default function HeroNeuralCore() {
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
             <span>LATENCY: &lt;14ms</span>
             <span className="text-white/20">|</span>
-            <span className="text-violet-300">CGPA 9.0</span>
+            <span className="text-violet-300">4th Sem SGPA: 8.89</span>
           </div>
         </div>
 

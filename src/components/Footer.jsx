@@ -91,7 +91,7 @@ export default function Footer() {
               <span>{PERSONAL_INFO.location}</span>
             </span>
             <span>•</span>
-            <span className="text-[#D8FF43]">9.0 CGPA Verified</span>
+            <span className="text-[#D8FF43]">4th Sem SGPA: 8.89/10</span>
           </div>
         </div>
 

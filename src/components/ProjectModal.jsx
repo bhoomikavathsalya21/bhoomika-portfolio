@@ -60,9 +60,35 @@ export default function ProjectModal({ project, onClose }) {
           {project.title}
         </h2>
 
-        <p className="text-sm sm:text-base text-[#8C939C] leading-relaxed mb-8 font-sans">
+        <p className="text-sm sm:text-base text-[#8C939C] leading-relaxed mb-6 font-sans">
           {project.description}
         </p>
+
+        {/* Problem Statement & Technical Contribution */}
+        {(project.problemStatement || project.contribution) && (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            {project.problemStatement && (
+              <div className="p-4 rounded-2xl bg-[#08090B] border border-white/[0.06]">
+                <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#4765FF] mb-1.5 font-bold">
+                  Problem Statement
+                </h4>
+                <p className="text-xs text-[#8C939C] leading-relaxed font-sans">
+                  {project.problemStatement}
+                </p>
+              </div>
+            )}
+            {project.contribution && (
+              <div className="p-4 rounded-2xl bg-[#08090B] border border-white/[0.06]">
+                <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D8FF43] mb-1.5 font-bold">
+                  Technical Contribution
+                </h4>
+                <p className="text-xs text-[#8C939C] leading-relaxed font-sans">
+                  {project.contribution}
+                </p>
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Technology Stack Tags */}
         <div className="mb-8">

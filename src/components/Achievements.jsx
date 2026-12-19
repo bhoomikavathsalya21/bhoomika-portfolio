@@ -39,72 +39,72 @@ export default function Achievements() {
             Podium & Milestones<span className="text-[#D8FF43]">.</span>
           </h2>
           <p className="mt-2 text-sm sm:text-base text-[#8C939C] max-w-xl font-sans">
-            Competitive hackathon rankings, Taluk topper academic distinctions, and intensive engineering training programs.
+            Competitive hackathon rankings, academic distinctions, and intensive engineering training programs.
           </p>
         </div>
 
         {/* Highlighted Podium Cards: Top 2 Competitions */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
           
-          {/* 6th Place State-Level Hackathon */}
+          {/* 2nd Prize Code Forge — Pragathya '26 */}
           <div className="p-8 sm:p-10 rounded-3xl bg-[#111419] border border-[#D8FF43]/40 relative overflow-hidden shadow-2xl group">
             <div className="absolute top-0 right-0 w-48 h-48 bg-[#D8FF43]/10 rounded-full blur-3xl pointer-events-none" />
 
             <div className="flex items-start justify-between mb-6 z-10 relative">
               <div className="w-12 h-12 rounded-2xl bg-[#08090B] border border-[#D8FF43]/30 flex items-center justify-center text-[#D8FF43] shadow-md">
-                <Trophy className="w-6 h-6" />
+                <Award className="w-6 h-6" />
               </div>
               <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#D8FF43]/10 text-[#D8FF43] border border-[#D8FF43]/30">
-                TOP 6% IN STATE
+                OCTOBER 2026
               </span>
             </div>
 
             <div className="font-display text-5xl sm:text-6xl font-black text-[#F4F1E8] tracking-tight mb-2">
-              6th Place
+              2nd Prize
             </div>
 
             <h3 className="font-display text-xl sm:text-2xl font-bold text-[#F4F1E8] mb-3">
-              State-Level Hackathon
+              Code Forge — Pragathya '26
             </h3>
 
             <p className="text-sm text-[#8C939C] leading-relaxed mb-6 font-sans">
-              Achieved 6th place among 100 participating teams across the state, developing an innovative campus-focused software prototype under high-pressure sprint conditions.
+              Secured 2nd Prize in the Code Forge 2-day software hackathon at Pragathya '26 State-Level Entrepreneurial Fest, organized by ME-RIISE Foundation at Malnad College of Engineering, Hassan.
             </p>
 
             <div className="pt-4 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono">
-              <span className="text-[#8C939C]">Team: <strong className="text-[#D8FF43] font-bold">Tensor Titans</strong></span>
-              <span className="text-emerald-400 font-semibold">100 Participating Teams</span>
+              <span className="text-[#8C939C]">Malnad College of Engineering</span>
+              <span className="text-[#D8FF43] font-bold">₹6,000 Team Prize Pool</span>
             </div>
           </div>
 
-          {/* 2nd Place Malnad Inter-College Competition */}
+          {/* 6th Place — AIthonathon 2.0: Building AI Agents */}
           <div className="p-8 sm:p-10 rounded-3xl bg-[#111419] border border-[#4765FF]/40 relative overflow-hidden shadow-2xl group">
             <div className="absolute top-0 right-0 w-48 h-48 bg-[#4765FF]/10 rounded-full blur-3xl pointer-events-none" />
 
             <div className="flex items-start justify-between mb-6 z-10 relative">
               <div className="w-12 h-12 rounded-2xl bg-[#08090B] border border-[#4765FF]/30 flex items-center justify-center text-[#4765FF] shadow-md">
-                <Award className="w-6 h-6" />
+                <Trophy className="w-6 h-6" />
               </div>
               <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#4765FF]/10 text-[#4765FF] border border-[#4765FF]/30">
-                PODIUM FINISH
+                NOVEMBER 2026
               </span>
             </div>
 
             <div className="font-display text-5xl sm:text-6xl font-black text-[#F4F1E8] tracking-tight mb-2">
-              2nd Place
+              6th / 100
             </div>
 
             <h3 className="font-display text-xl sm:text-2xl font-bold text-[#F4F1E8] mb-3">
-              Malnad Inter-College Competition
+              AIthonathon 2.0: Building AI Agents
             </h3>
 
             <p className="text-sm text-[#8C939C] leading-relaxed mb-6 font-sans">
-              Secured second place in a competitive inter-college technical competition, delivering strong technical execution and presentation.
+              Placed 6th among 100 participating teams in AIthonathon 2.0 (Automathon 2.0): Building AI Agents, organized by the Department of CSE (AI & ML), Malnad College of Engineering, Hassan.
             </p>
 
             <div className="pt-4 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono">
-              <span className="text-[#8C939C]">Prize Recognition:</span>
-              <span className="text-[#4765FF] font-bold font-mono">₹6,000 Team Prize Pool</span>
+              <span className="text-[#8C939C]">Team: <strong className="text-[#F4F1E8]">Tensor Titans</strong></span>
+              <span className="text-[#4765FF] font-bold">100 Participating Teams</span>
             </div>
           </div>
 

@@ -5,7 +5,7 @@ import ConstellationCanvas from './ConstellationCanvas';
 
 export default function Skills() {
   const [activeGroup, setActiveGroup] = useState('all');
-  const [hoveredSkill, setHoveredSkill] = useState(SKILL_CATEGORIES[4].skills[0]); // default to Groq API
+  const [hoveredSkill, setHoveredSkill] = useState(SKILL_CATEGORIES[3].skills[3]); // default to GraphRAG
 
   const allSkills = SKILL_CATEGORIES.flatMap(cat => 
     cat.skills.map(s => ({ ...s, category: cat.name, categoryId: cat.id }))
@@ -166,7 +166,7 @@ export default function Skills() {
 
             <div className="pt-4 border-t border-white/[0.06] flex items-center justify-between text-xs font-mono text-[#8C939C]">
               <span>AUTHENTIC SKILLSET</span>
-              <span className="text-[#D8FF43]">GEC HASSAN // 9.0 CGPA</span>
+              <span className="text-[#D8FF43]">GEC HASSAN // 4TH SEM SGPA: 8.89/10</span>
             </div>
           </div>
 

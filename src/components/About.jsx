@@ -100,23 +100,23 @@ export default function About() {
               <div className="flex items-start justify-between">
                 <div>
                   <span className="text-xs font-mono uppercase tracking-widest text-[#D8FF43]">
-                    ACADEMIC EXCELLENCE
+                    4TH SEMESTER SGPA
                   </span>
                   <div className="mt-2 flex items-baseline gap-2">
                     <span className="font-display text-6xl font-black text-[#F4F1E8] tracking-tight">
-                      {PERSONAL_INFO.cgpa}
+                      {PERSONAL_INFO.sgpa}
                     </span>
-                    <span className="text-sm font-mono text-[#8C939C]">/ 10.0 CGPA</span>
+                    <span className="text-sm font-mono text-[#8C939C]">/ 10 SGPA</span>
                   </div>
                 </div>
 
                 <div className="px-3 py-1 rounded-full bg-[#D8FF43]/10 border border-[#D8FF43]/30 text-[#D8FF43] text-xs font-mono font-bold">
-                  DISTINCTION
+                  5TH SEM CSE
                 </div>
               </div>
 
               <p className="mt-4 text-xs text-[#8C939C] leading-relaxed font-sans">
-                Maintained across five rigorous semesters of Computer Science and Engineering coursework at Government Engineering College, Hassan.
+                4th Semester SGPA in B.E. Computer Science and Engineering at Government Engineering College, Hassan, Karnataka.
               </p>
 
               <div className="mt-6 pt-4 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono">
@@ -133,7 +133,7 @@ export default function About() {
 
               <div className="flex items-center justify-between py-1.5 text-xs">
                 <span className="text-[#8C939C]">SSLC Distinction</span>
-                <span className="font-mono text-[#D8FF43] font-semibold">97.44% · Taluk Topper</span>
+                <span className="font-mono text-[#D8FF43] font-semibold">97.44%</span>
               </div>
 
               <div className="flex items-center justify-between py-1.5 text-xs">
@@ -142,13 +142,13 @@ export default function About() {
               </div>
 
               <div className="flex items-center justify-between py-1.5 text-xs">
-                <span className="text-[#8C939C]">State-Level Hackathon</span>
-                <span className="font-mono text-[#4765FF] font-semibold">6th Place / 100 Teams</span>
+                <span className="text-[#8C939C]">Code Forge (Pragathya '26)</span>
+                <span className="font-mono text-[#D8FF43] font-semibold">2nd Prize · Oct 2026</span>
               </div>
 
               <div className="flex items-center justify-between py-1.5 text-xs">
-                <span className="text-[#8C939C]">Malnad Competition</span>
-                <span className="font-mono text-[#F4F1E8] font-semibold">2nd Place · ₹6,000 Pool</span>
+                <span className="text-[#8C939C]">AIthonathon 2.0</span>
+                <span className="font-mono text-[#4765FF] font-semibold">6th Place / 100 Teams</span>
               </div>
 
               <div className="flex items-center justify-between py-1.5 text-xs">

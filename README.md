@@ -59,7 +59,7 @@ A bespoke, award-winning developer portfolio and interactive digital atelier bui
 4. **Milestones & Honors Wall**:
    - 6th Place State-Level Hackathon (Tensor Titans, 100 teams)
    - 2nd Place Malnad Inter-College Competition (₹6,000 cash prize pool)
-   - Taluk Topper SSLC (97.44%)
+   - SSLC Academic Distinction (97.44%)
    - Pre-University Course Academic Distinction (93.00%)
    - Academic Consistency: 9.0 CGPA across 5 semesters at Government Engineering College, Hassan
    - InternForte 10-week intensive Python software training & Ahlya Bootcamp
